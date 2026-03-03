@@ -127,6 +127,60 @@
 - Inception-v4, Inception-ResNet and the Impact of Residual Connections on Learning, by Christian S., Sergey I., Vincent V. & Alexander A A. (2017) (Cited: 520) [[pdf]](https://arxiv.org/pdf/1602.07261.pdf) Very deep convolutional networks have been central to the largest advances in image recognition performance in recent years. With an ensemble of three residual and one Inception-v4, we achieve 3.08% top-5 error on the test set of the ImageNet classification (CLS) challenge.
 
 
+---
+
+## Modern Era (2017-2025)
+
+### Transformers Attention
+- Attention is all you need (2017), A. Vaswani et al. *(Google)* [[pdf]](https://arxiv.org/pdf/1706.03762) :sparkles:
+- BERT: Pre-training of deep bidirectional transformers for language understanding (2018), J. Devlin et al. *(Google)* [[pdf]](https://arxiv.org/pdf/1810.04805) :sparkles:
+- Language models are unsupervised multitask learners (GPT-2) (2019), A. Radford et al. *(OpenAI)* [[pdf]](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) :sparkles:
+
+### Large Language Models
+- Language models are few-shot learners (GPT-3) (2020), T. Brown et al. *(OpenAI)* [[pdf]](https://arxiv.org/pdf/2005.14165) :sparkles:
+- PaLM: Scaling language modeling with pathways (2022), A. Chowdhery et al. *(Google)* [[pdf]](https://arxiv.org/pdf/2204.02311)
+- Training compute-optimal large language models (Chinchilla) (2022), J. Hoffmann et al. *(DeepMind)* [[pdf]](https://arxiv.org/pdf/2203.15556) :sparkles:
+- LLaMA: Open and efficient foundation language models (2023), H. Touvron et al. *(Meta)* [[pdf]](https://arxiv.org/pdf/2302.13971) :sparkles:
+
+### Vision Transformers
+- An image is worth 16x16 words: Transformers for image recognition at scale (ViT) (2020), A. Dosovitskiy et al. *(Google)* [[pdf]](https://arxiv.org/pdf/2010.11929) :sparkles:
+- Emerging properties in self-supervised vision transformers (DINO) (2021), M. Caron et al. *(Facebook)* [[pdf]](https://arxiv.org/pdf/2104.14294)
+- Segment anything (2023), A. Kirillov et al. *(Meta)* [[pdf]](https://arxiv.org/pdf/2304.02643) :sparkles:
+
+### Generative Models Diffusion
+- Denoising diffusion probabilistic models (2020), J. Ho et al. *(Google)* [[pdf]](https://arxiv.org/pdf/2006.11239) :sparkles:
+- Zero-shot text-to-image generation (DALL-E) (2021), A. Ramesh et al. *(OpenAI)* [[pdf]](https://arxiv.org/pdf/2102.12092)
+- High-resolution image synthesis with latent diffusion models (Stable Diffusion) (2022), R. Rombach et al. [[pdf]](https://arxiv.org/pdf/2112.10752) :sparkles:
+- Hierarchical text-conditional image generation with CLIP latents (DALL-E 2) (2022), A. Ramesh et al. *(OpenAI)* [[pdf]](https://arxiv.org/pdf/2204.06125)
+
+### Multimodal
+- Learning transferable visual models from natural language supervision (CLIP) (2021), A. Radford et al. *(OpenAI)* [[pdf]](https://arxiv.org/pdf/2103.00020) :sparkles:
+- Flamingo: A visual language model for few-shot learning (2022), J.-B. Alayrac et al. *(DeepMind)* [[pdf]](https://arxiv.org/pdf/2204.14198)
+
+### Reinforcement Learning Alignment
+- Mastering Atari, Go, chess and shogi by planning with a learned model (MuZero) (2019), J. Schrittwieser et al. *(DeepMind)* [[pdf]](https://arxiv.org/pdf/1911.08265)
+- Highly accurate protein structure prediction with AlphaFold (2021), J. Jumper et al. *(DeepMind)* [[pdf]](https://www.nature.com/articles/s41586-021-03819-2) :sparkles:
+- Training language models to follow instructions with human feedback (InstructGPT) (2022), L. Ouyang et al. *(OpenAI)* [[pdf]](https://arxiv.org/pdf/2203.02155) :sparkles:
+
+### Efficiency Architecture
+- MobileNetV2: Inverted residuals and linear bottlenecks (2018), M. Sandler et al. *(Google)* [[pdf]](https://arxiv.org/pdf/1801.04381)
+- EfficientNet: Rethinking model scaling for convolutional neural networks (2019), M. Tan and Q. Le *(Google)* [[pdf]](https://arxiv.org/pdf/1905.11946)
+- Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity (2021), W. Fedus et al. *(Google)* [[pdf]](https://arxiv.org/pdf/2101.03961)
+- LoRA: Low-rank adaptation of large language models (2021), E. Hu et al. *(Microsoft)* [[pdf]](https://arxiv.org/pdf/2106.09685) :sparkles:
+- FlashAttention: Fast and memory-efficient exact attention with IO-awareness (2022), T. Dao et al. *(Stanford)* [[pdf]](https://arxiv.org/pdf/2205.14135) :sparkles:
+
+### Self-Supervised Learning
+- A simple framework for contrastive learning of visual representations (SimCLR) (2020), T. Chen et al. *(Google)* [[pdf]](https://arxiv.org/pdf/2002.05709) :sparkles:
+- Bootstrap your own latent: A new approach to self-supervised learning (BYOL) (2020), J.-B. Grill et al. *(DeepMind)* [[pdf]](https://arxiv.org/pdf/2006.07733)
+- Masked autoencoders are scalable vision learners (MAE) (2021), K. He et al. *(Facebook)* [[pdf]](https://arxiv.org/pdf/2111.06377)
+
+### Theory Scaling
+- Neural tangent kernel: Convergence and generalization in neural networks (2018), A. Jacot et al. [[pdf]](https://arxiv.org/pdf/1806.07572)
+- The lottery ticket hypothesis: Finding sparse, trainable neural networks (2019), J. Frankle and M. Carlin *(MIT)* [[pdf]](https://arxiv.org/pdf/1803.03635) :sparkles:
+- Scaling laws for neural language models (2020), J. Kaplan et al. *(OpenAI)* [[pdf]](https://arxiv.org/pdf/2001.08361) :sparkles:
+
+---
+
 ### Free Deep Learning Books
 
 This collection includes books on all aspects of deep learning. It begins with titles that cover the subject as a whole, before moving onto work that should help beginners expand their knowledge from machine learning to deep learning. The list concludes with books that discuss neural networks, both titles that introduce the topic and ones that go in-depth, covering the architecture of such networks.
